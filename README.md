@@ -30,59 +30,127 @@ root@prod:~# uptime
   up 9 years, load average: way too many tickets
 ```
 
-### 🛠️ Stack (a.k.a. things that page me at 3 AM)
+### 🗺️ The stack, drawn by someone who has to fix it
 
-**Systems**
-<p>
-  <img src="https://img.shields.io/badge/Windows%20Server-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows Server" />
-  <img src="https://img.shields.io/badge/Active%20Directory-003366?style=for-the-badge&logo=microsoft&logoColor=white" alt="Active Directory" />
-  <img src="https://img.shields.io/badge/Red%20Hat-EE0000?style=for-the-badge&logo=redhat&logoColor=white" alt="Red Hat" />
-  <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" alt="Debian" />
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu" />
-  <img src="https://img.shields.io/badge/Rocky%20Linux-10B981?style=for-the-badge&logo=rockylinux&logoColor=white" alt="Rocky Linux" />
-</p>
+```text
+                .-~~~~~~~~-.
+           .-~~(  THE      )~~-.
+          (     INTERNET        )     <- hostile. as usual.
+           `-.___________________.-'
+                          |
+   +----------------------+---------------------+
+   | EDGE // NGFW                               |  <- says "no" for a living
+   | FortiGate . Palo Alto . Check Point        |
+   | pfSense . WatchGuard                       |
+   | IPS/IDS . WAF . IPsec/SSL VPN . SD-WAN     |
+   +--------------------------------------------+
+                          |
+   +----------------------+---------------------+
+   | CORE // SWITCHING & ROUTING                |  <- the reason it's never the network*
+   | Cisco IOS/NX-OS . Huawei                   |
+   | BGP . OSPF . STP . LACP . NAT . ACL        |
+   +------+------------------------------+------+
+          |               |              |
+      [VLAN 10]       [VLAN 20]      [VLAN 99]
+        users          servers         mgmt  <- don't.
+                          |
+   +----------------------+---------------------+
+   | COMPUTE // VIRTUALIZATION                  |  <- where the VMs breed
+   | VMware vSphere . ESXi . vCenter . vSAN     |
+   | Hyper-V . Proxmox VE                       |
+   | Docker . Kubernetes . LXC                  |
+   +------+------------------------------+------+
+          |                              |
+  +-------+--------+             +-------+--------+
+  | WINDOWS SERVER |             |     LINUX      |
+  | AD . GPO . DNS |             | RHEL . Debian  |
+  | Exchange . PKI |             | Ubuntu . Rocky |
+  | ADFS . WSUS    |             | Satellite      |
+  +-------+--------+             +-------+--------+
+          |                              |
+   +------+------------------------------+------+
+   | BACKUP // DR                               |  <- RTO/RPO: tested, not hoped
+   | Veeam B&R . Acronis . storage replication  |
+   | SAN . NAS . iSCSI . NFS . RAID             |
+   +--------------------------------------------+
+                          |
+   +----------------------+---------------------+
+   | EYES // MONITORING & SIEM                  |  <- I see everything. mostly.
+   | Wazuh . Zabbix . Grafana . SolarWinds      |
+   | CIS Benchmarks . vuln assessment           |
+   +--------------------------------------------+
+                          |
+   +----------------------+---------------------+
+   | HANDS // AUTOMATION                        |  <- if I did it twice, it's a script
+   | Ansible . PowerShell . Bash . Python       |
+   | SQL Server . MySQL . MariaDB               |
+   +--------------------------------------------+
 
-**Network & Security**
-<p>
-  <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco" />
-  <img src="https://img.shields.io/badge/Fortinet-EE3124?style=for-the-badge&logo=fortinet&logoColor=white" alt="Fortinet" />
-  <img src="https://img.shields.io/badge/Palo%20Alto-FA582D?style=for-the-badge&logo=paloaltonetworks&logoColor=white" alt="Palo Alto" />
-  <img src="https://img.shields.io/badge/Check%20Point-E5007E?style=for-the-badge&logo=checkpoint&logoColor=white" alt="Check Point" />
-  <img src="https://img.shields.io/badge/pfSense-212121?style=for-the-badge&logo=pfsense&logoColor=white" alt="pfSense" />
-  <img src="https://img.shields.io/badge/Wazuh-005571?style=for-the-badge&logo=wazuh&logoColor=white" alt="Wazuh" />
-</p>
+   * it's DNS.
+```
 
-**Virtualization, Containers & Backup**
-<p>
-  <img src="https://img.shields.io/badge/VMware%20vSphere-607078?style=for-the-badge&logo=vmware&logoColor=white" alt="VMware vSphere" />
-  <img src="https://img.shields.io/badge/Hyper--V-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Hyper-V" />
-  <img src="https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white" alt="Proxmox" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/Veeam-00B336?style=for-the-badge&logo=veeam&logoColor=white" alt="Veeam" />
-</p>
-
-**Automation & Monitoring**
-<p>
-  <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" alt="Ansible" />
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge&logo=zabbix&logoColor=white" alt="Zabbix" />
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana" />
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-</p>
-
-**After hours**
-<p>
-  <img src="https://skillicons.dev/icons?i=unity,cs,js,git&theme=dark" alt="game dev" />
-</p>
+<table>
+  <tr>
+    <td align="center" width="170"><b>🪟🐧<br/>Systems</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Windows%20Server-0d1117?style=for-the-badge&logo=windows&logoColor=39ff14" alt="Windows Server" />
+      <img src="https://img.shields.io/badge/Active%20Directory-0d1117?style=for-the-badge&logo=microsoft&logoColor=39ff14" alt="Active Directory" />
+      <img src="https://img.shields.io/badge/Red%20Hat-0d1117?style=for-the-badge&logo=redhat&logoColor=39ff14" alt="Red Hat" />
+      <img src="https://img.shields.io/badge/Debian-0d1117?style=for-the-badge&logo=debian&logoColor=39ff14" alt="Debian" />
+      <img src="https://img.shields.io/badge/Ubuntu-0d1117?style=for-the-badge&logo=ubuntu&logoColor=39ff14" alt="Ubuntu" />
+      <img src="https://img.shields.io/badge/Rocky%20Linux-0d1117?style=for-the-badge&logo=rockylinux&logoColor=39ff14" alt="Rocky Linux" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="170"><b>🔥🛡️<br/>Network & Security</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Cisco-0d1117?style=for-the-badge&logo=cisco&logoColor=39ff14" alt="Cisco" />
+      <img src="https://img.shields.io/badge/Fortinet-0d1117?style=for-the-badge&logo=fortinet&logoColor=39ff14" alt="Fortinet" />
+      <img src="https://img.shields.io/badge/Palo%20Alto-0d1117?style=for-the-badge&logo=paloaltonetworks&logoColor=39ff14" alt="Palo Alto" />
+      <img src="https://img.shields.io/badge/Check%20Point-0d1117?style=for-the-badge&logo=checkpoint&logoColor=39ff14" alt="Check Point" />
+      <img src="https://img.shields.io/badge/pfSense-0d1117?style=for-the-badge&logo=pfsense&logoColor=39ff14" alt="pfSense" />
+      <img src="https://img.shields.io/badge/Wazuh-0d1117?style=for-the-badge&logo=wazuh&logoColor=39ff14" alt="Wazuh" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="170"><b>☁️📦<br/>Virtualization & Containers</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/VMware%20vSphere-0d1117?style=for-the-badge&logo=vmware&logoColor=39ff14" alt="VMware vSphere" />
+      <img src="https://img.shields.io/badge/Hyper--V-0d1117?style=for-the-badge&logo=microsoft&logoColor=39ff14" alt="Hyper-V" />
+      <img src="https://img.shields.io/badge/Proxmox-0d1117?style=for-the-badge&logo=proxmox&logoColor=39ff14" alt="Proxmox" />
+      <img src="https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=39ff14" alt="Docker" />
+      <img src="https://img.shields.io/badge/Kubernetes-0d1117?style=for-the-badge&logo=kubernetes&logoColor=39ff14" alt="Kubernetes" />
+      <img src="https://img.shields.io/badge/Veeam-0d1117?style=for-the-badge&logo=veeam&logoColor=39ff14" alt="Veeam" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="170"><b>🤖📊<br/>Automation & Monitoring</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Ansible-0d1117?style=for-the-badge&logo=ansible&logoColor=39ff14" alt="Ansible" />
+      <img src="https://img.shields.io/badge/PowerShell-0d1117?style=for-the-badge&logo=powershell&logoColor=39ff14" alt="PowerShell" />
+      <img src="https://img.shields.io/badge/Bash-0d1117?style=for-the-badge&logo=gnubash&logoColor=39ff14" alt="Bash" />
+      <img src="https://img.shields.io/badge/Zabbix-0d1117?style=for-the-badge&logo=zabbix&logoColor=39ff14" alt="Zabbix" />
+      <img src="https://img.shields.io/badge/Grafana-0d1117?style=for-the-badge&logo=grafana&logoColor=39ff14" alt="Grafana" />
+      <img src="https://img.shields.io/badge/SQL%20Server-0d1117?style=for-the-badge&logo=microsoftsqlserver&logoColor=39ff14" alt="SQL Server" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="170"><b>🎮🌙<br/>After hours</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Unity-0d1117?style=for-the-badge&logo=unity&logoColor=39ff14" alt="Unity" />
+      <img src="https://img.shields.io/badge/C%23-0d1117?style=for-the-badge&logo=dotnet&logoColor=39ff14" alt="C#" />
+      <img src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=39ff14" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=39ff14" alt="Git" />
+    </td>
+  </tr>
+</table>
 
 ### 📜 Certified (so it's official)
 
 <p>
-  <img src="https://img.shields.io/badge/Cisco-CCNA-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white&labelColor=000000" alt="CCNA" />
-  <img src="https://img.shields.io/badge/LPI-LPIC--1-39ff14?style=for-the-badge&logo=linux&logoColor=white&labelColor=000000" alt="LPIC-1" />
-  <img src="https://img.shields.io/badge/LPI-Linux%20Essentials-39ff14?style=for-the-badge&logo=linux&logoColor=white&labelColor=000000" alt="LPI Linux Essentials" />
+  <img src="https://img.shields.io/badge/Cisco-CCNA-39ff14?style=for-the-badge&logo=cisco&logoColor=39ff14&labelColor=0d1117" alt="CCNA" />
+  <img src="https://img.shields.io/badge/LPI-LPIC--1-39ff14?style=for-the-badge&logo=linux&logoColor=39ff14&labelColor=0d1117" alt="LPIC-1" />
+  <img src="https://img.shields.io/badge/LPI-Linux%20Essentials-39ff14?style=for-the-badge&logo=linux&logoColor=39ff14&labelColor=0d1117" alt="LPI Linux Essentials" />
 </p>
 
 ### 📈 Proof of life
