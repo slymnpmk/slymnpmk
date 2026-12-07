@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,100:0d3b1e&height=200&section=header&text=%24%20whoami&fontSize=52&fontColor=39ff14&fontAlignY=40&desc=Senior%20System%20%26%20Network%20Administrator%20%C2%B7%20professional%20blame%20absorber&descAlignY=62&descSize=16&animation=fadeIn" alt="header" />
+  <img src="./assets/header.svg" width="100%" alt="$ whoami — Senior System & Network Administrator" />
 </p>
 
 <p align="center">
