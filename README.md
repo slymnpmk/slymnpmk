@@ -43,6 +43,7 @@ root@prod:~# uptime
    | FortiGate . Palo Alto . Check Point        |
    | pfSense . WatchGuard                       |
    | IPS/IDS . WAF . IPsec/SSL VPN . SD-WAN     |
+   | CIS Benchmarks . vuln assessment           |
    +--------------------------------------------+
                           |
    +----------------------+---------------------+
@@ -69,6 +70,13 @@ root@prod:~# uptime
   +-------+--------+             +-------+--------+
           |                              |
    +------+------------------------------+------+
+   | DATA // DATABASES                          |  <- nobody drops a table on my watch
+   | SQL Server . MySQL . MariaDB . PostgreSQL  |
+   | Always On . replication . backup/restore   |
+   | indexing . query tuning                    |
+   +--------------------------------------------+
+                          |
+   +----------------------+---------------------+
    | BACKUP // DR                               |  <- RTO/RPO: tested, not hoped
    | Veeam B&R . Acronis . storage replication  |
    | SAN . NAS . iSCSI . NFS . RAID             |
@@ -77,21 +85,30 @@ root@prod:~# uptime
    +----------------------+---------------------+
    | EYES // MONITORING & SIEM                  |  <- I see everything. mostly.
    | Wazuh . Zabbix . Grafana . SolarWinds      |
-   | CIS Benchmarks . vuln assessment           |
    +--------------------------------------------+
                           |
    +----------------------+---------------------+
    | HANDS // AUTOMATION                        |  <- if I did it twice, it's a script
    | Ansible . PowerShell . Bash . Python       |
-   | SQL Server . MySQL . MariaDB               |
    +--------------------------------------------+
 
    * it's DNS.
 ```
 
+### 🚀 Open source
+
+| Project | What it does |
+|---|---|
+| [**Crowflight**](https://github.com/Badnite-Tech-Games/crowflight) | A friendly window for iperf3: network speed, latency under load, browser test for phones |
+| [**Confcrow**](https://github.com/Badnite-Tech-Games/confcrow) | Checks and tidies YAML, nginx, netplan, sshd, fstab and more, with a preview before any change |
+| [**WifiMotion**](https://github.com/slymnpmk/WifiMotion) | Experimental Wi-Fi based motion detection for Windows, no extra hardware |
+| [**grundig-tv-debloat**](https://github.com/slymnpmk/grundig-tv-debloat) | Reversible debloat list for Grundig Android TV |
+
+### 🧰 Toolbox
+
 <table>
   <tr>
-    <td align="center" width="170"><b>🪟🐧<br/>Systems</b></td>
+    <td align="center" width="200"><b>Systems</b></td>
     <td>
       <img src="https://img.shields.io/badge/Windows%20Server-0d1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM5ZmYxNCI%2BPHBhdGggZD0iTTEgMy41IDEwIDIuM3Y4LjlIMXpNMTEgMi4xIDIzIC41djEwLjdIMTF6TTEgMTIuMmg5djguOWwtOS0xLjJ6TTExIDEyLjJoMTJ2MTAuOWwtMTItMS42eiIvPjwvc3ZnPg%3D%3D&logoColor=39ff14" alt="Windows Server" />
       <img src="https://img.shields.io/badge/Active%20Directory-0d1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM5ZmYxNCI%2BPHBhdGggZD0iTTEgMy41IDEwIDIuM3Y4LjlIMXpNMTEgMi4xIDIzIC41djEwLjdIMTF6TTEgMTIuMmg5djguOWwtOS0xLjJ6TTExIDEyLjJoMTJ2MTAuOWwtMTItMS42eiIvPjwvc3ZnPg%3D%3D&logoColor=39ff14" alt="Active Directory" />
@@ -102,7 +119,7 @@ root@prod:~# uptime
     </td>
   </tr>
   <tr>
-    <td align="center" width="170"><b>🔥🛡️<br/>Network & Security</b></td>
+    <td align="center" width="200"><b>Network & Security</b></td>
     <td>
       <img src="https://img.shields.io/badge/Cisco-0d1117?style=for-the-badge&logo=cisco&logoColor=39ff14" alt="Cisco" />
       <img src="https://img.shields.io/badge/Fortinet-0d1117?style=for-the-badge&logo=fortinet&logoColor=39ff14" alt="Fortinet" />
@@ -113,29 +130,43 @@ root@prod:~# uptime
     </td>
   </tr>
   <tr>
-    <td align="center" width="170"><b>☁️📦<br/>Virtualization & Containers</b></td>
+    <td align="center" width="200"><b>Virtualization & Containers</b></td>
     <td>
       <img src="https://img.shields.io/badge/VMware%20vSphere-0d1117?style=for-the-badge&logo=vmware&logoColor=39ff14" alt="VMware vSphere" />
       <img src="https://img.shields.io/badge/Hyper--V-0d1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM5ZmYxNCI%2BPHBhdGggZD0iTTEgMy41IDEwIDIuM3Y4LjlIMXpNMTEgMi4xIDIzIC41djEwLjdIMTF6TTEgMTIuMmg5djguOWwtOS0xLjJ6TTExIDEyLjJoMTJ2MTAuOWwtMTItMS42eiIvPjwvc3ZnPg%3D%3D&logoColor=39ff14" alt="Hyper-V" />
       <img src="https://img.shields.io/badge/Proxmox-0d1117?style=for-the-badge&logo=proxmox&logoColor=39ff14" alt="Proxmox" />
       <img src="https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=39ff14" alt="Docker" />
       <img src="https://img.shields.io/badge/Kubernetes-0d1117?style=for-the-badge&logo=kubernetes&logoColor=39ff14" alt="Kubernetes" />
-      <img src="https://img.shields.io/badge/Veeam-0d1117?style=for-the-badge&logo=veeam&logoColor=39ff14" alt="Veeam" />
     </td>
   </tr>
   <tr>
-    <td align="center" width="170"><b>🤖📊<br/>Automation & Monitoring</b></td>
+    <td align="center" width="200"><b>Databases</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/SQL%20Server-0d1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM5ZmYxNCI%2BPGVsbGlwc2UgY3g9IjEyIiBjeT0iNSIgcng9IjkiIHJ5PSIzIi8%2BPHBhdGggZD0iTTMgN3Y1YzAgMS43IDQgMyA5IDNzOS0xLjMgOS0zVjdjMCAxLjctNCAzLTkgM1MzIDguNyAzIDd6bTAgN3Y1YzAgMS43IDQgMyA5IDNzOS0xLjMgOS0zdi01YzAgMS43LTQgMy05IDNzLTktMS4zLTktM3oiLz48L3N2Zz4%3D&logoColor=39ff14" alt="SQL Server" />
+      <img src="https://img.shields.io/badge/MySQL-0d1117?style=for-the-badge&logo=mysql&logoColor=39ff14" alt="MySQL" />
+      <img src="https://img.shields.io/badge/MariaDB-0d1117?style=for-the-badge&logo=mariadb&logoColor=39ff14" alt="MariaDB" />
+      <img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=39ff14" alt="PostgreSQL" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="200"><b>Backup & Monitoring</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Veeam-0d1117?style=for-the-badge&logo=veeam&logoColor=39ff14" alt="Veeam" />
+      <img src="https://img.shields.io/badge/Zabbix-0d1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzlmZjE0IiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTEgMTJoNWwzLTggNiAxNiAzLThoNSIvPjwvc3ZnPg%3D%3D&logoColor=39ff14" alt="Zabbix" />
+      <img src="https://img.shields.io/badge/Grafana-0d1117?style=for-the-badge&logo=grafana&logoColor=39ff14" alt="Grafana" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="200"><b>Automation</b></td>
     <td>
       <img src="https://img.shields.io/badge/Ansible-0d1117?style=for-the-badge&logo=ansible&logoColor=39ff14" alt="Ansible" />
       <img src="https://img.shields.io/badge/PowerShell-0d1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzlmZjE0IiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBkPSJNMyA1bDcgNy03IDdNMTIgMTloOSIvPjwvc3ZnPg%3D%3D&logoColor=39ff14" alt="PowerShell" />
       <img src="https://img.shields.io/badge/Bash-0d1117?style=for-the-badge&logo=gnubash&logoColor=39ff14" alt="Bash" />
-      <img src="https://img.shields.io/badge/Zabbix-0d1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzlmZjE0IiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTEgMTJoNWwzLTggNiAxNiAzLThoNSIvPjwvc3ZnPg%3D%3D&logoColor=39ff14" alt="Zabbix" />
-      <img src="https://img.shields.io/badge/Grafana-0d1117?style=for-the-badge&logo=grafana&logoColor=39ff14" alt="Grafana" />
-      <img src="https://img.shields.io/badge/SQL%20Server-0d1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM5ZmYxNCI%2BPGVsbGlwc2UgY3g9IjEyIiBjeT0iNSIgcng9IjkiIHJ5PSIzIi8%2BPHBhdGggZD0iTTMgN3Y1YzAgMS43IDQgMyA5IDNzOS0xLjMgOS0zVjdjMCAxLjctNCAzLTkgM1MzIDguNyAzIDd6bTAgN3Y1YzAgMS43IDQgMyA5IDNzOS0xLjMgOS0zdi01YzAgMS43LTQgMy05IDNzLTktMS4zLTktM3oiLz48L3N2Zz4%3D&logoColor=39ff14" alt="SQL Server" />
+      <img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=39ff14" alt="Python" />
     </td>
   </tr>
   <tr>
-    <td align="center" width="170"><b>🎮🌙<br/>After hours</b></td>
+    <td align="center" width="200"><b>After hours</b></td>
     <td>
       <img src="https://img.shields.io/badge/Unity-0d1117?style=for-the-badge&logo=unity&logoColor=39ff14" alt="Unity" />
       <img src="https://img.shields.io/badge/C%23-0d1117?style=for-the-badge&logo=dotnet&logoColor=39ff14" alt="C#" />
