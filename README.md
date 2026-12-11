@@ -24,14 +24,14 @@
       <p><i>Sleep well. We're up.</i></p>
       <p>IT consultancy and systems integration: networks, data centers and delivery pipelines, with the engineers who keep them running.</p>
       <p><a href="https://badnite.tech"><img src="https://img.shields.io/badge/badnite.tech-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="badnite.tech" /></a></p>
-    </td>
+<img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
     <td width="50%" valign="top" align="center">
       <a href="https://badnitegames.co"><img src="https://raw.githubusercontent.com/Badnite-Tech-Games/.github/main/profile/assets/games-dark.svg" height="56" alt="Badnite Games" /></a>
       <h3><a href="https://badnitegames.co">Badnite Games</a></h3>
       <p><i>Good games for bad nights.</i></p>
       <p>A small indie studio making mobile and PC games after dark. Friendlier users, and nobody opens a priority one ticket about a duck.</p>
       <p><a href="https://badnitegames.co"><img src="https://img.shields.io/badge/badnitegames.co-b4532a?style=for-the-badge&logo=unity&logoColor=white" alt="badnitegames.co" /></a></p>
-    </td>
+<img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
   </tr>
 </table>
 
@@ -55,22 +55,22 @@
       <a href="https://github.com/Badnite-Tech-Games/crowflight"><img src="https://raw.githubusercontent.com/Badnite-Tech-Games/crowflight/main/docs/screenshots/en/test.png" alt="Crowflight window" /></a>
       <h3 align="center"><a href="https://github.com/Badnite-Tech-Games/crowflight">Crowflight</a></h3>
       <p align="center">A friendly window for iperf3: network speed, latency under load and a browser test for phones.</p>
-    </td>
+<img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
     <td width="50%" valign="top">
       <a href="https://github.com/Badnite-Tech-Games/confcrow"><img src="https://raw.githubusercontent.com/Badnite-Tech-Games/confcrow/main/docs/screenshots/en/check.png" alt="Confcrow window" /></a>
       <h3 align="center"><a href="https://github.com/Badnite-Tech-Games/confcrow">Confcrow</a></h3>
       <p align="center">Checks and tidies YAML, nginx, netplan, sshd, fstab and more, with a preview before any change.</p>
-    </td>
+<img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
   </tr>
   <tr>
     <td valign="top">
       <h3 align="center"><a href="https://github.com/slymnpmk/WifiMotion">WifiMotion</a></h3>
       <p align="center">Experimental motion detection from Wi-Fi signals on Windows. No extra hardware, some healthy suspicion.</p>
-    </td>
+<img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
     <td valign="top">
       <h3 align="center"><a href="https://github.com/slymnpmk/grundig-tv-debloat">grundig-tv-debloat</a></h3>
       <p align="center">A reversible debloat list for Grundig Android TV, because a TV should mostly be a TV.</p>
-    </td>
+<img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
   </tr>
 </table>
 
