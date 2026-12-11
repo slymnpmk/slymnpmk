@@ -12,6 +12,29 @@
   <img src="./assets/stats.svg" width="100%" alt="9+ years, 3 sectors, 3 certifications, 2 open source apps" />
 </p>
 
+## Badnite
+
+<p align="center">I am one of the three people behind both halves of Badnite.</p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://badnite.tech"><img src="https://raw.githubusercontent.com/Badnite-Tech-Games/.github/main/profile/assets/tech-dark.svg" height="56" alt="Badnite Tech" /></a>
+      <h3><a href="https://badnite.tech">Badnite Tech</a></h3>
+      <p><i>Sleep well. We're up.</i></p>
+      <p>IT consultancy and systems integration: networks, data centers and delivery pipelines, with the engineers who keep them running.</p>
+      <p><a href="https://badnite.tech"><img src="https://img.shields.io/badge/badnite.tech-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="badnite.tech" /></a></p>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://badnitegames.co"><img src="https://raw.githubusercontent.com/Badnite-Tech-Games/.github/main/profile/assets/games-dark.svg" height="56" alt="Badnite Games" /></a>
+      <h3><a href="https://badnitegames.co">Badnite Games</a></h3>
+      <p><i>Good games for bad nights.</i></p>
+      <p>A small indie studio making mobile and PC games after dark. Friendlier users, and nobody opens a priority one ticket about a duck.</p>
+      <p><a href="https://badnitegames.co"><img src="https://img.shields.io/badge/badnitegames.co-b4532a?style=for-the-badge&logo=unity&logoColor=white" alt="badnitegames.co" /></a></p>
+    </td>
+  </tr>
+</table>
+
 ## What I do
 
 <p align="center">
@@ -104,9 +127,5 @@
   
 <img src="https://img.shields.io/badge/Cisco-CCNA-3ccfb4?style=for-the-badge&logo=cisco&logoColor=white&labelColor=1f2630" alt="CCNA" />  <img src="https://img.shields.io/badge/LPI-LPIC--1-3ccfb4?style=for-the-badge&logo=linux&logoColor=white&labelColor=1f2630" alt="LPIC-1" />  <img src="https://img.shields.io/badge/LPI-Linux%20Essentials-3ccfb4?style=for-the-badge&logo=linux&logoColor=white&labelColor=1f2630" alt="LPI Linux Essentials" />
 </p>
-
-## After hours
-
-I make games at [**Badnite Games**](https://badnitegames.co). Different bugs, friendlier users, and nobody opens a priority one ticket about a duck.
 
 <p align="center"><sub>Most of my work lives behind firewalls. If you can see it from here, we should talk.</sub></p>
