@@ -52,12 +52,12 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Badnite-Tech-Games/crowflight"><img src="https://raw.githubusercontent.com/Badnite-Tech-Games/crowflight/main/docs/screenshots/en/test.png" alt="Crowflight window" /></a>
+      <a href="https://github.com/Badnite-Tech-Games/crowflight"><img src="https://raw.githubusercontent.com/Badnite-Tech-Games/.github/main/profile/assets/crowflight.webp" alt="Crowflight window" /></a>
       <h3 align="center"><a href="https://github.com/Badnite-Tech-Games/crowflight">Crowflight</a></h3>
       <p align="center">A friendly window for iperf3: network speed, latency under load and a browser test for phones.</p>
 <img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Badnite-Tech-Games/confcrow"><img src="https://raw.githubusercontent.com/Badnite-Tech-Games/confcrow/main/docs/screenshots/en/check.png" alt="Confcrow window" /></a>
+      <a href="https://github.com/Badnite-Tech-Games/confcrow"><img src="https://raw.githubusercontent.com/Badnite-Tech-Games/.github/main/profile/assets/confcrow.webp" alt="Confcrow window" /></a>
       <h3 align="center"><a href="https://github.com/Badnite-Tech-Games/confcrow">Confcrow</a></h3>
       <p align="center">Checks and tidies YAML, nginx, netplan, sshd, fstab and more, with a preview before any change.</p>
 <img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
